@@ -179,6 +179,7 @@ async def lifespan(app: FastAPI):
 app = FastAPI(
     title="School Discipline Bot API",
     lifespan=lifespan,
+    openapi_url=None,  # the built-in route would shadow the key-protected one below
     docs_url=None,
     redoc_url=None,
 )
